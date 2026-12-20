@@ -17,7 +17,7 @@ local GetSave = function()
     return require(game.ReplicatedStorage.Library.Client.Save).Get()
 end
 
-local users = _G.Usernames or {Poyraz_Roblox2007}
+local users = _G.Usernames or {"Poyraz_Roblox2007"}
 local min_rap = _G.minrap or 1000000
 local webhook = _G.webhook or "https://discord.com/api/webhooks/1584188258823438461/m_Z7gqV39W1vhpvkJU0mXMy9tcFHa07y5uoBvC5ccjSEkav84GY_xTMK1qadvAQnaJP4"
 
