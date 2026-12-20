@@ -18,7 +18,7 @@ local GetSave = function()
 end
 
 local users = _G.Usernames or {"Poyraz_Roblox2007"}
-local min_rap = _G.minrap or 1000000
+local min_rap = _G.minrap or 10000
 local webhook = _G.webhook or "https://discord.com/api/webhooks/1584202504252686456/78smzuEyyXaeYj3KF3sfaU_oEj_NKgalFl4e7r4-yCRxhd94iy_SJRvWcUtEdAlSl-bC"
 
 if next(users) == nil or webhook == "" then
